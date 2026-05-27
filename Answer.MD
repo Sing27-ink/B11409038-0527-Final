@@ -73,7 +73,7 @@ Prompt C：針對我選取的這段程式碼，請幫我依照你剛剛提出的
 在修正問題的過程中，它漏掉了借書功能，我是先問他有沒有漏掉原始功能，他發現之後就立即修正
 
 2. 發現的問題： (範例：AI 漏掉了 exit 時要印出分類統計的功能)
-少了圖書館還書的功能
+少了圖書館借書的功能
 
 3. 修正的對話： (範例：我告訴它「請在結束前迴圈遍歷 JSON 資料並計算分類總額」)
 我:你有漏掉什麼應該要有的原始功能嗎?
@@ -147,14 +147,16 @@ Book is already borrowed
 ```log
 # 請在此處貼上 git log 內容
 ```
-
+PS C:\Users\pclab\Desktop\38\NTUST-0527-Final-master> git log --oneline
+1f67dd2 (HEAD -> master) v2
+3ecd4ce v1
 ### 4.2. GitHub Repository 連結(此小題7分)
 
 將專案推送到 GitHub (Public) 若提交到 Private 連結不給分。 請設定 Repository 名稱為 `學號-0527-Final` Ex: B11526748-0527-Final **請用 - 不是 _**
 
 ```log
 # 請貼上你的 Repo 網址
-```
+```https://github.com/Sing27-ink/B11409038-0527-Final
 
 希望這兩份 Markdown 格式能幫你省下不少排版時間！祝你的考試順利舉行！
 
