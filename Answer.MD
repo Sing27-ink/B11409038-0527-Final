@@ -70,7 +70,7 @@ Prompt C：針對我選取的這段程式碼，請幫我依照你剛剛提出的
 ### 2.2 AI 錯誤處理
 
 1. AI 在撰寫過程中是否有出錯？（例如：漏寫了某個功能、語法錯誤）你是如何發現並請它修正的？
-在修正問題的過程中，它漏掉了還書功能，我是先問他有沒有漏掉原始功能，他發現之後就立即修正
+在修正問題的過程中，它漏掉了借書功能，我是先問他有沒有漏掉原始功能，他發現之後就立即修正
 
 2. 發現的問題： (範例：AI 漏掉了 exit 時要印出分類統計的功能)
 少了圖書館還書的功能
@@ -78,9 +78,10 @@ Prompt C：針對我選取的這段程式碼，請幫我依照你剛剛提出的
 3. 修正的對話： (範例：我告訴它「請在結束前迴圈遍歷 JSON 資料並計算分類總額」)
 我:你有漏掉什麼應該要有的原始功能嗎?
 
-它:是的，經檢查後發現目前的程式碼中漏掉了以下應該保留的原始功能：
- 還書功能 (return)
-在原始程式碼中，雖然沒有明確提到，但應該有一個功能可以將書籍的狀態從 borrowed 改回 available（或其他狀態），這是圖書管理系統的基本功能之一。
+它:在重構程式碼時，以下功能需要保留：
+
+借書功能 (borrow)：需要檢查書籍是否存在，並更新狀態。
+資料儲存格式：原始程式使用 @@ 和 ## 分隔符儲存資料，需改為更標準的 JSON 格式。
 ---
 
 ## 三、 成果驗證與測試  (共2小題，每小題10分，總共20分)
@@ -95,15 +96,15 @@ Prompt C：針對我選取的這段程式碼，請幫我依照你剛剛提出的
 PS C:\Users\pclab\Desktop\38\NTUST-0527-Final-master> python modern_library.py
 === 圖書管理系統 v1.0 (Modern) ===
 > add 深入淺出Python/978001/available
-Success
+ISBN already exists
 > add 資料結構理論/978002/available
-Success
+ISBN already exists
 > add 演算法實作/978003/available
-Success
+ISBN already exists
 > add 重複測試書/978001/available
 ISBN already exists
 > borrow 978002
-Updated
+Book is already borrowed
 > show
 書名: 深入淺出Python, ISBN: 978001, 狀態: available
 書名: 資料結構理論, ISBN: 978002, 狀態: borrowed
